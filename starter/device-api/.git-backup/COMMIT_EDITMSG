@@ -1,0 +1,1 @@
+Dọn cấu trúc: hàm dùng chung sang src/lib (upperCode thành normalizeCode), thêm npm run check (test và kiểm tên), bỏ npm run all

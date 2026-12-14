@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 60851eabe2cf2470a52d4a93f9c9220519797caf Nam <nam@example.com> 1796176800 +0700	commit (initial): API mượn thiết bị: xem, mượn, trả /devices (9 test)
+60851eabe2cf2470a52d4a93f9c9220519797caf 671b81055e1485dedef97902bd0c6297649deb8b Nam <nam@example.com> 1796810400 +0700	commit: Dọn cấu trúc: hàm dùng chung sang src/lib (upperCode thành normalizeCode), thêm npm run check (test và kiểm tên), bỏ npm run all
